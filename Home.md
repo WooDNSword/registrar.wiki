@@ -1,0 +1,1 @@
+Welcome to the WooDNSword Registrar wiki! Please enjoy your stay.
